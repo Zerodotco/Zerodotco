@@ -22,7 +22,7 @@
       width="40"
     />
   </a>
-  <a href="https://www.instagram.com/zerodotcocom/" target="_blank" rel="noreferrer">
-    @zerodotcocom
+  <a href="https://www.instagram.com/zerodotcoc/" target="_blank" rel="noreferrer">
+    @zerodotcoc
   </a>
 </p>

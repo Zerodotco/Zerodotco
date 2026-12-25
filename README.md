@@ -16,7 +16,6 @@
 
 <h3>🤝 Connect with me</h3>
 <p>
-  <a href="https://www.linkedin.com/in/zerodotco/" target="_blank" rel="noreferrer">
     <img
       src="<h1 align="center">Hi 👋, I'm Dheeraj Kumar Shah</h1>
 <h3 align="center">Computer Science Student | Aspiring Robotics Engineer 🤖</h3>
@@ -36,14 +35,7 @@
 
 <h3>🤝 Connect with me</h3>
 <p>
-  <a href="https://www.linkedin.com/in/zerodotco/" target="_blank" rel="noreferrer">
-    <img
-      src="https://jsdelivr.net"
-      alt="LinkedIn"
-      height="30"
-      width="30"
-    />
-  </a>
+
   <a href="https://www.linkedin.com/in/zerodotco/" target="_blank" rel="noreferrer">
     Connect with me on LinkedIn
   </a>

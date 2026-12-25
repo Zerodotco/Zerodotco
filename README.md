@@ -1,20 +1,3 @@
-<h1 align="center">Hi 👋, I'm Dheeraj Kumar Shah</h1>
-<h3 align="center">Computer Science Student | Aspiring Robotics Engineer 🤖</h3>
-
-<p align="center">
-  I'm teaching myself programming and robotics, and documenting my learning journey here.
-</p>
-
-<ul>
-  <li>🌱 Currently learning <strong>C++</strong></li>
-  <li>🧭 Next on my roadmap: <strong>ROS (Robot Operating System)</strong></li>
-  <li>🎯 My goal: <strong>Become a robotics engineer</strong></li>
-</ul>
-
-<h3>💻 Language I'm learning</h3>
-<p>📘 C++ — currently learning</p>
-
-<h3>🤝 Connect with me</h3>
 <p>
    <h1>Hi 👋, I'm Dheeraj Kumar Shah</h1>
 <h3 align="center">Computer Science Student | Aspiring Robotics Engineer 🤖</h3>

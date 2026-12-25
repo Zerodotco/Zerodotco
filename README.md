@@ -5,24 +5,26 @@
   I'm teaching myself programming and robotics, and documenting my learning journey here.
 </p>
 
-- 🌱 Currently learning **C++**
-- 🧭 Next on my roadmap: **ROS (Robot Operating System)**
-- 🎯 My goal: **Become a robotics engineer**
+<ul>
+  <li>🌱 Currently learning <strong>C++</strong></li>
+  <li>🧭 Next on my roadmap: <strong>ROS (Robot Operating System)</strong></li>
+  <li>🎯 My goal: <strong>Become a robotics engineer</strong></li>
+</ul>
 
-<h3 align="left">💻 Language I'm learning</h3>
-<p align="left">📘 C++ — currently learning</p>
+<h3>💻 Language I'm learning</h3>
+<p>📘 C++ — currently learning</p>
 
-<h3 align="left">🤝 Connect with me</h3>
-<p align="left">
-  <a href="https://www.instagram.com/zerodotcocom/" target="_blank" rel="noreferrer">
+<h3>🤝 Connect with me</h3>
+<p>
+  <a href="https://www.linkedin.com/in/zerodotco/" target="_blank" rel="noreferrer">
     <img
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-      alt="Instagram"
+      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linkedin.svg"
+      alt="LinkedIn"
       height="30"
       width="40"
     />
   </a>
-  <a href="https://www.instagram.com/zerodotcoc/" target="_blank" rel="noreferrer">
-    @zerodotcoc
+  <a href="https://www.linkedin.com/in/zerodotco/" target="_blank" rel="noreferrer">
+    Connect with me on LinkedIn
   </a>
 </p>

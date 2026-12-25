@@ -1,21 +1,28 @@
-# Hi, I'm Dheeraj Kumar Shah 👋
+<h1 align="center">Hi 👋, I'm Dheeraj Kumar Shah</h1>
+<h3 align="center">Computer Science Student | Aspiring Robotics Engineer 🤖</h3>
 
-**Computer Science Student | Aspiring Robotics Engineer**
+<p align="center">
+  I'm teaching myself programming and robotics, and documenting my learning journey here.
+</p>
 
-I’m learning independently and working toward my goal of becoming a robotics engineer. I’m currently learning C++ and documenting my progress as I go.
+- 🌱 Currently learning **C++**
+- 🧭 Next on my roadmap: **ROS (Robot Operating System)**
+- 🎯 My goal: **Become a robotics engineer**
 
-## My learning journey
+<h3 align="left">💻 Language I'm learning</h3>
+<p align="left">📘 C++ — currently learning</p>
 
-- **Currently learning:** C++
-- **Next on my roadmap:** ROS (Robot Operating System)
-- **Goal:** Build my knowledge through practice and robotics projects
-
-## Projects and progress
-
-I’ll use this GitHub profile to share my practice code, notes, and projects as I build them.
-
-## Connect with me
-
-- [Instagram](https://www.instagram.com/zerodotcocom/)
-
-Thanks for visiting! If you’re learning programming or robotics too, feel free to connect.
+<h3 align="left">🤝 Connect with me</h3>
+<p align="left">
+  <a href="https://www.instagram.com/zerodotcocom/" target="_blank" rel="noreferrer">
+    <img
+      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
+      alt="Instagram"
+      height="30"
+      width="40"
+    />
+  </a>
+  <a href="https://www.instagram.com/zerodotcocom/" target="_blank" rel="noreferrer">
+    @zerodotcocom
+  </a>
+</p>
